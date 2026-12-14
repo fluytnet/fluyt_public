@@ -1,0 +1,172 @@
+# Fluyt Binary License
+
+## In plain language
+
+The numbered sections below are the agreement. This is what they say.
+
+- **Fluyt runs free as Fluyt Observe.** Without a license key, the binary
+  runs the Observe edition. You can use it for any purpose, including in
+  production at your company, except to offer a competing commercial product
+  or service.
+- **Change execution and the paid editions need a license key** from Fluyt
+  LLC. Your order for that key sets its terms.
+- **Don't bypass the license check** or take apart the closed parts of the
+  binary.
+- **Your data stays yours.** The software does not send your data or usage
+  information to us.
+- **The Observe source is separate.** It is published under the Functional
+  Source License. This agreement covers the binaries we build, which also
+  contain code that isn't published.
+- **No warranty,** and our liability is limited.
+
+---
+
+## Terms
+
+By downloading, installing or using the Software, You accept these terms. If
+You accept them on behalf of an organization, You confirm that You can bind
+it, and "You" means that organization.
+
+### 1. Definitions
+
+- **"We" or "Us"** means Fluyt LLC, a New York limited liability company.
+- **"You"** means the person or organization that uses the Software.
+- **"Software"** means the Fluyt executables We distribute, including those
+  published at https://github.com/fluytnet/fluyt_public, their updates, and
+  the documentation We supply with them.
+- **"Observe Edition"** means the features the Software provides when no
+  valid License Key is installed.
+- **"Licensed Editions"** means the Core, Pro and Enterprise editions and any
+  other features the Software enables only with a valid License Key.
+- **"License Key"** means a license file signed by Us that enables a Licensed
+  Edition for an installation.
+- **"Order"** means a separate agreement, order form or written terms under
+  which We issue You a License Key.
+- **"Competing Use"** means making the Software, or any part of it, available
+  to others in a commercial product or service that substitutes for the
+  Software or for any other product or service We offer, or that offers the
+  same or substantially similar functionality.
+
+### 2. License to the Observe Edition
+
+We grant You a worldwide, non-exclusive, non-transferable, royalty-free
+license to install and use the Software in the Observe Edition for any
+purpose other than a Competing Use, including internal production use, and
+in connection with professional services You provide to someone else who
+uses the Software under these terms.
+
+You may make copies of the Software for Your installations and for backup.
+You may redistribute unmodified copies of the Software free of charge,
+provided each copy includes these terms and the NOTICE file.
+
+### 3. Licensed Editions
+
+You may use a Licensed Edition only with a valid License Key issued to You
+under an Order, and only within the scope, quantities and term the Order and
+License Key set. The Order governs Your use of the Licensed Edition; where it
+conflicts with these terms, the Order prevails.
+
+When a License Key expires or ends, the Software returns to the Observe
+Edition. Your data remains in Your installation.
+
+### 4. Restrictions
+
+You will not, and will not permit anyone else to:
+
+1. circumvent, disable, modify or interfere with the Software's License Key
+   verification or edition controls, or use a Licensed Edition without a
+   valid License Key;
+2. create, distribute or use License Keys that We did not issue;
+3. reverse engineer, decompile or disassemble the Software, except to the
+   extent applicable law expressly permits it despite this restriction;
+4. modify the Software or distribute modified copies of it;
+5. remove or alter any copyright, trademark or license notice in the
+   Software;
+6. use the Software for a Competing Use; or
+7. rent, lease, sell or sublicense the Software, except as an Order allows.
+
+These restrictions apply to the Software as We build and distribute it. They
+do not limit Your rights to the Fluyt Observe source under section 5.
+
+### 5. The Fluyt Observe source
+
+We publish the source of Fluyt Observe at
+https://github.com/fluytnet/fluyt_observe under the Functional Source License,
+Version 1.1, with the Apache License 2.0 future license. That license, not
+this agreement, governs what You may do with that source and anything You
+build from it.
+
+### 6. Third-party components
+
+The Software includes third-party components under their own licenses. The
+NOTICE file supplied with the Software lists them and reproduces their
+license texts. Nothing in this agreement limits Your rights under those
+licenses.
+
+### 7. Your data
+
+You own the data the Software collects and stores in Your installation. The
+Software does not send Your data or information about Your use of it to Us.
+The Software connects only to the devices and endpoints You configure.
+
+### 8. Ownership and trademarks
+
+We and Our licensors own the Software. We grant You only the rights stated in
+these terms. Fluyt and the Fluyt logos are trademarks of Fluyt LLC; these
+terms grant no right to use them, except to identify Us as the origin of the
+Software.
+
+### 9. Feedback
+
+If You give Us suggestions or feedback about the Software, We may use them
+without obligation to You.
+
+### 10. Updates and support
+
+We may release updates to the Software. We have no obligation to provide
+updates, maintenance or support, except as an Order provides.
+
+### 11. Termination
+
+Your rights under these terms end automatically if You breach them. If You
+cure the breach within 30 days after We notify You of it, Your rights are
+reinstated. When Your rights end, You will stop using the Software and delete
+Your copies. Sections 4 and 8 through 15 survive termination.
+
+### 12. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS" AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES OF FITNESS FOR A PARTICULAR
+PURPOSE, MERCHANTABILITY, TITLE OR NON-INFRINGEMENT, EXCEPT AS AN ORDER
+EXPRESSLY PROVIDES.
+
+### 13. Limitation of liability
+
+TO THE EXTENT PERMITTED BY LAW, WE WILL NOT BE LIABLE FOR ANY INDIRECT,
+SPECIAL, INCIDENTAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS,
+REVENUE OR DATA, ARISING OUT OF OR RELATED TO THE SOFTWARE, EVEN IF WE HAVE
+BEEN INFORMED OF THEIR POSSIBILITY. OUR TOTAL LIABILITY ARISING OUT OF OR
+RELATED TO THE SOFTWARE WILL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID US
+FOR THE SOFTWARE IN THE 12 MONTHS BEFORE THE CLAIM AND US$100, UNLESS AN ORDER
+PROVIDES OTHERWISE.
+
+### 14. Export and sanctions
+
+You will comply with the export control and sanctions laws that apply to
+Your use of the Software, and will not use or export it in violation of
+them.
+
+### 15. General
+
+- These terms are governed by the laws of the State of New York, excluding its
+  conflict-of-law rules. The state and federal courts located in New York have
+  exclusive jurisdiction over any dispute arising out of these terms, except
+  that either party may seek injunctive relief in any court.
+- You may not assign these terms without Our written consent. We may assign
+  them to a successor to Our business or the Software.
+- These terms, with any Order, are the entire agreement between You and Us
+  about the Software. If any provision is held unenforceable, the rest
+  remains in effect. A failure to enforce a provision is not a waiver.
+- If You are a U.S. government entity, the Software is commercial computer
+  software, and the government's rights in it are those stated in these
+  terms.

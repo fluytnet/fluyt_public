@@ -73,10 +73,9 @@ Rotate to a new filename/version rather than edit an active credential document.
 Windows paths must use their canonical local-drive spelling; network/device
 namespaces, short-name aliases, reparse points and hard links are unsupported.
 
-A signed license is required for licensed capabilities; public download does
-not issue a license or grant product-source rights. Obtain evaluation access
-and applicable terms from the Fluyt owner. Do not commit credentials, licenses,
-installation identity, device inventories or private keys to this repository.
+Licensed capabilities require a signed license key; see [License](#license).
+Do not commit credentials, licenses, installation identity, device
+inventories or private keys to this repository.
 
 Keep data and executable backups separately. Stop the server before replacing
 an executable, then restart with the same account and data directory. Fresh
@@ -86,3 +85,15 @@ Linux release checks exercise the executable through isolated HTTPS setup,
 login, inventory streaming and restart using simulated device transport.
 Native platform credential/runtime and SQLite checks have their own CI scope.
 These checks do not qualify every live vendor, device version or feature.
+
+## License
+
+The binaries are licensed under the [Fluyt Binary License](LICENSE). Without a
+license key they run as Fluyt Observe, free for any purpose except a competing
+commercial product or service. Change execution and the Core, Pro and
+Enterprise editions require a license key from Fluyt LLC.
+
+The source of Fluyt Observe is published separately at
+[fluytnet/fluyt_observe](https://github.com/fluytnet/fluyt_observe) under the
+Functional Source License, Version 1.1, with the Apache License 2.0 future
+license (FSL-1.1-ALv2).
